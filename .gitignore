@@ -13,3 +13,10 @@ venv/
 
 # Keep processed folder structure
 !data/processed/.gitkeep
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+*.xlsx
+*.pkl
+*.joblib
